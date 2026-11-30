@@ -1,4 +1,4 @@
 status: ok
-tid_utc: 2026-11-23T09:01:54Z
-dato_dk: 2026-11-23
-uge_dk: 2026-W48
+tid_utc: 2026-11-30T20:13:33Z
+dato_dk: 2026-11-30
+uge_dk: 2026-W49
