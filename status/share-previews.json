@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T21:40:37.628Z",
+  "generatedAt": "2026-12-07T22:10:13.707Z",
   "dashboard": "Udenlandske lønmodtagere",
   "real": 8,
   "fallback": 0,
@@ -7,27 +7,27 @@
     {
       "id": "timeChart",
       "real": true,
-      "bytes": 99045
+      "bytes": 98706
     },
     {
       "id": "shareChart",
       "real": true,
-      "bytes": 73041
+      "bytes": 73180
     },
     {
       "id": "nationalityChart",
       "real": true,
-      "bytes": 57935
+      "bytes": 58028
     },
     {
       "id": "branchChart",
       "real": true,
-      "bytes": 69279
+      "bytes": 69255
     },
     {
       "id": "residenceChart",
       "real": true,
-      "bytes": 91186
+      "bytes": 91160
     },
     {
       "id": "permitChart",
