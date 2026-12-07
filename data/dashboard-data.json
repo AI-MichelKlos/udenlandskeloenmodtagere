@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated": "2026-12-04",
-    "retrievedAt": "2026-12-04",
-    "checkedAt": "2026-12-04T16:35:47+01:00",
+    "updated": "2026-12-07",
+    "retrievedAt": "2026-12-07",
+    "checkedAt": "2026-12-07T21:26:21+01:00",
     "sourceStatus": {
       "foreignWorkers": {
         "state": "ok",
@@ -11,16 +11,16 @@
         "latestPeriod": "2026M09",
         "unit": "personer og fuldtidsbeskæftigede",
         "seasonalAdjustment": "faktiske tal, ikke sæsonkorrigeret",
-        "checkedAt": "2026-12-04T16:35:47+01:00"
+        "checkedAt": "2026-12-07T21:26:21+01:00"
       },
       "totalEmployees": {
         "state": "ok",
         "source": "Jobindsats.dk / STAR",
         "dataset": "y25l01",
-        "latestPeriod": "2026M09",
+        "latestPeriod": "2026M10",
         "unit": "fuldtidsbeskæftigede lønmodtagere",
         "seasonalAdjustment": "faktiske tal, ikke sæsonkorrigeret",
-        "checkedAt": "2026-12-04T16:35:47+01:00"
+        "checkedAt": "2026-12-07T21:26:21+01:00"
       },
       "residence": {
         "state": "ok",
@@ -29,7 +29,7 @@
         "latestPeriod": "2026M09",
         "unit": "personer",
         "seasonalAdjustment": "faktiske tal, ikke sæsonkorrigeret",
-        "checkedAt": "2026-12-04T16:35:47+01:00"
+        "checkedAt": "2026-12-07T21:26:21+01:00"
       },
       "residencePermits": {
         "state": "ok",
@@ -38,7 +38,7 @@
         "latestPeriod": "2026M09",
         "unit": "personer",
         "seasonalAdjustment": "faktiske tal, ikke sæsonkorrigeret",
-        "checkedAt": "2026-12-04T16:35:47+01:00"
+        "checkedAt": "2026-12-07T21:26:21+01:00"
       },
       "regions": {
         "state": "ok",
@@ -47,7 +47,7 @@
         "latestPeriod": "2026M09",
         "unit": "personer og fuldtidsbeskæftigede",
         "seasonalAdjustment": "faktiske tal, ikke sæsonkorrigeret",
-        "checkedAt": "2026-12-04T16:35:47+01:00"
+        "checkedAt": "2026-12-07T21:26:21+01:00"
       },
       "retention": {
         "state": "ok",
@@ -57,7 +57,7 @@
         "selectedCohort": "2021M09",
         "unit": "andel, pct.",
         "seasonalAdjustment": "ikke relevant",
-        "checkedAt": "2026-12-04T16:35:47+01:00"
+        "checkedAt": "2026-12-07T21:26:21+01:00"
       }
     },
     "updateStatus": {
@@ -71,7 +71,7 @@
         "retention"
       ],
       "failed": [],
-      "checkedAt": "2026-12-04T16:35:47+01:00"
+      "checkedAt": "2026-12-07T21:26:21+01:00"
     },
     "methodNotes": [
       "Andelen er beregnet som udenlandske fuldtidsbeskæftigede divideret med Jobindsats-målingen 'Antal lønmodtagere efter bopæl'.",
@@ -770,7 +770,6 @@
     },
     "share": {
       "labels": [
-        "2008M04",
         "2008M05",
         "2008M06",
         "2008M07",
@@ -994,7 +993,6 @@
         "2026M09"
       ],
       "values": [
-        5.8048,
         5.9031,
         6.0079,
         5.9317,
@@ -1125,7 +1123,7 @@
         9.8042,
         9.5085,
         9.7472,
-        9.8892,
+        9.8891,
         9.9024,
         9.9961,
         10.1059,
@@ -1147,82 +1145,82 @@
         10.3892,
         10.4579,
         10.2048,
-        10.0051,
+        10.005,
         10.1906,
         10.3365,
         10.3518,
         10.537,
         10.7308,
         10.7172,
-        10.8521,
+        10.852,
         10.9998,
         11.1421,
-        11.3101,
+        11.31,
         11.1339,
-        10.9437,
-        11.2712,
-        11.5531,
-        11.5544,
-        11.8094,
-        11.9741,
+        10.9436,
+        11.2711,
+        11.553,
+        11.5543,
+        11.8093,
+        11.974,
         11.9895,
         12.0874,
-        12.202,
-        12.2538,
+        12.2019,
+        12.2537,
         12.3324,
         12.0846,
-        11.922,
-        12.1993,
-        12.3891,
-        12.3507,
-        12.6189,
-        12.7014,
-        12.6883,
-        12.7426,
-        12.8397,
-        12.9159,
-        12.9767,
-        12.7175,
-        12.5823,
-        12.8787,
-        13.015,
-        13.0276,
-        13.1856,
-        13.2856,
-        13.2707,
+        11.9219,
+        12.1992,
+        12.389,
+        12.3506,
+        12.6188,
+        12.7013,
+        12.6882,
+        12.7425,
+        12.8396,
+        12.9158,
+        12.9766,
+        12.7174,
+        12.5822,
+        12.8786,
+        13.0149,
+        13.0275,
+        13.1855,
+        13.2855,
+        13.2706,
         13.3734,
-        13.432,
-        13.4954,
-        13.5334,
-        13.2454,
+        13.4319,
+        13.4953,
+        13.5333,
+        13.2453,
         13.1096,
-        13.4194,
-        13.6375,
-        13.607,
-        13.8224,
-        13.8999,
-        13.9653,
-        14.0458,
-        14.0877,
-        14.1631,
-        14.191,
-        13.8875,
-        13.7413,
-        14.028,
-        14.215,
-        14.2113,
-        14.471,
-        14.5579,
-        14.6383,
-        14.6479,
-        14.6296
+        13.4193,
+        13.6374,
+        13.6069,
+        13.8223,
+        13.8997,
+        13.9652,
+        14.0457,
+        14.0875,
+        14.1629,
+        14.1907,
+        13.8866,
+        13.7404,
+        14.0271,
+        14.2145,
+        14.2101,
+        14.4694,
+        14.556,
+        14.6346,
+        14.6437,
+        14.6139
       ],
       "kpi": {
         "period": "2026M09",
-        "value": 14.6296,
+        "value": 14.6139,
         "lastYearPeriod": "2025M09",
-        "lastYearValue": 14.0877,
-        "changePp12m": 0.5419
+        "lastYearValue": 14.0875,
+        "changePp12m": 0.5264
       }
     },
     "nationalities": {
@@ -1345,142 +1343,142 @@
           "label": "Branche i alt",
           "foreignPersons": 451376.0,
           "foreignFulltime": 374455.0,
-          "totalFulltime": 2559564.0,
-          "share": 14.6296
+          "totalFulltime": 2562328.0,
+          "share": 14.6139
         },
         {
           "label": "Offentlig administration, undervisn. og sundhed",
           "foreignPersons": 79322.0,
           "foreignFulltime": 65134.0,
-          "totalFulltime": 838950.0,
-          "share": 7.7638
+          "totalFulltime": 839486.0,
+          "share": 7.7588
         },
         {
           "label": "Handel",
           "foreignPersons": 55656.0,
           "foreignFulltime": 40914.0,
-          "totalFulltime": 330798.0,
-          "share": 12.3683
+          "totalFulltime": 330950.0,
+          "share": 12.3626
         },
         {
           "label": "Industri",
           "foreignPersons": 64229.0,
           "foreignFulltime": 56103.0,
-          "totalFulltime": 297356.0,
-          "share": 18.8673
+          "totalFulltime": 297487.0,
+          "share": 18.859
         },
         {
           "label": "Videnservice",
           "foreignPersons": 26421.0,
           "foreignFulltime": 23503.0,
-          "totalFulltime": 172742.0,
-          "share": 13.6058
+          "totalFulltime": 173046.0,
+          "share": 13.5819
         },
         {
           "label": "Bygge og anlæg",
           "foreignPersons": 37379.0,
           "foreignFulltime": 30566.0,
-          "totalFulltime": 171899.0,
-          "share": 17.7814
+          "totalFulltime": 172300.0,
+          "share": 17.74
         },
         {
           "label": "Rejsebureau, rengøring o.a. operationel service",
           "foreignPersons": 63751.0,
           "foreignFulltime": 42007.0,
-          "totalFulltime": 132459.0,
-          "share": 31.7132
+          "totalFulltime": 132842.0,
+          "share": 31.6218
         },
         {
           "label": "Transport",
           "foreignPersons": 39434.0,
           "foreignFulltime": 29184.0,
-          "totalFulltime": 123944.0,
-          "share": 23.5461
+          "totalFulltime": 124157.0,
+          "share": 23.5057
         },
         {
           "label": "Information og kommunikation",
           "foreignPersons": 17936.0,
           "foreignFulltime": 16244.0,
-          "totalFulltime": 110058.0,
-          "share": 14.7595
+          "totalFulltime": 110223.0,
+          "share": 14.7374
         },
         {
           "label": "Finansiering og forsikring",
           "foreignPersons": 7622.0,
           "foreignFulltime": 6773.0,
-          "totalFulltime": 88545.0,
-          "share": 7.6492
+          "totalFulltime": 88556.0,
+          "share": 7.6483
         },
         {
           "label": "Hoteller og restauranter",
           "foreignPersons": 49681.0,
           "foreignFulltime": 32045.0,
-          "totalFulltime": 84811.0,
-          "share": 37.784
+          "totalFulltime": 84973.0,
+          "share": 37.712
         },
         {
           "label": "Andre serviceydelser  mv.",
           "foreignPersons": 8141.0,
           "foreignFulltime": 5601.0,
-          "totalFulltime": 51449.0,
-          "share": 10.8865
+          "totalFulltime": 51511.0,
+          "share": 10.8734
         },
         {
           "label": "Kultur og fritid",
           "foreignPersons": 7134.0,
           "foreignFulltime": 4137.0,
-          "totalFulltime": 40884.0,
-          "share": 10.1189
+          "totalFulltime": 40923.0,
+          "share": 10.1092
         },
         {
           "label": "Ejendomshandel og udlejning",
           "foreignPersons": 5266.0,
           "foreignFulltime": 3122.0,
-          "totalFulltime": 38300.0,
-          "share": 8.1514
+          "totalFulltime": 38332.0,
+          "share": 8.1446
         },
         {
           "label": "Landbrug, skovbrug og fiskeri",
           "foreignPersons": 16600.0,
           "foreignFulltime": 14034.0,
-          "totalFulltime": 35757.0,
-          "share": 39.2483
+          "totalFulltime": 35810.0,
+          "share": 39.1902
         },
         {
           "label": "Energiforsyning",
           "foreignPersons": 1985.0,
           "foreignFulltime": 1853.0,
-          "totalFulltime": 17050.0,
-          "share": 10.868
+          "totalFulltime": 17052.0,
+          "share": 10.8668
         },
         {
           "label": "Vandforsyning og renovation",
           "foreignPersons": 1216.0,
           "foreignFulltime": 1004.0,
-          "totalFulltime": 13303.0,
-          "share": 7.5472
+          "totalFulltime": 13357.0,
+          "share": 7.5167
         },
         {
           "label": "Uoplyst aktivitet",
           "foreignPersons": 2662.0,
           "foreignFulltime": 1648.0,
-          "totalFulltime": 7915.0,
-          "share": 20.8212
+          "totalFulltime": 7980.0,
+          "share": 20.6516
         },
         {
           "label": "Råstofindvinding",
           "foreignPersons": 671.0,
           "foreignFulltime": 581.0,
-          "totalFulltime": 3342.0,
-          "share": 17.3848
+          "totalFulltime": 3345.0,
+          "share": 17.3692
         }
       ],
       "highestShare": {
         "label": "Landbrug, skovbrug og fiskeri",
         "foreignPersons": 16600.0,
         "foreignFulltime": 14034.0,
-        "totalFulltime": 35757.0,
-        "share": 39.2483
+        "totalFulltime": 35810.0,
+        "share": 39.1902
       }
     },
     "residence": {
