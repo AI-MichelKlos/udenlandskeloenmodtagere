@@ -61,17 +61,12 @@
       }
     },
     "updateStatus": {
-      "state": "ok",
-      "successful": [
-        "foreignWorkers",
-        "totalEmployees",
-        "residence",
-        "residencePermits",
-        "regions",
-        "retention"
+      "state": "failed",
+      "successful": [],
+      "failed": [
+        "Jobindsats-kald fejlede: <urlopen error timed out>"
       ],
-      "failed": [],
-      "checkedAt": "2026-12-09T22:56:46+01:00"
+      "checkedAt": "2026-12-14T10:19:15+01:00"
     },
     "methodNotes": [
       "Andelen er beregnet som udenlandske fuldtidsbeskæftigede divideret med Jobindsats-målingen 'Antal lønmodtagere efter bopæl'.",
