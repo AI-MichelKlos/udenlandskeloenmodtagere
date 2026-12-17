@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated": "2026-12-09",
-    "retrievedAt": "2026-12-09",
-    "checkedAt": "2026-12-09T22:56:46+01:00",
+    "updated": "2026-12-17",
+    "retrievedAt": "2026-12-17",
+    "checkedAt": "2026-12-17T14:55:53+01:00",
     "sourceStatus": {
       "foreignWorkers": {
         "state": "ok",
@@ -11,7 +11,7 @@
         "latestPeriod": "2026M09",
         "unit": "personer og fuldtidsbeskæftigede",
         "seasonalAdjustment": "faktiske tal, ikke sæsonkorrigeret",
-        "checkedAt": "2026-12-09T22:56:46+01:00"
+        "checkedAt": "2026-12-17T14:55:53+01:00"
       },
       "totalEmployees": {
         "state": "ok",
@@ -20,7 +20,7 @@
         "latestPeriod": "2026M10",
         "unit": "fuldtidsbeskæftigede lønmodtagere",
         "seasonalAdjustment": "faktiske tal, ikke sæsonkorrigeret",
-        "checkedAt": "2026-12-09T22:56:46+01:00"
+        "checkedAt": "2026-12-17T14:55:53+01:00"
       },
       "residence": {
         "state": "ok",
@@ -29,7 +29,7 @@
         "latestPeriod": "2026M09",
         "unit": "personer",
         "seasonalAdjustment": "faktiske tal, ikke sæsonkorrigeret",
-        "checkedAt": "2026-12-09T22:56:46+01:00"
+        "checkedAt": "2026-12-17T14:55:53+01:00"
       },
       "residencePermits": {
         "state": "ok",
@@ -38,7 +38,7 @@
         "latestPeriod": "2026M09",
         "unit": "personer",
         "seasonalAdjustment": "faktiske tal, ikke sæsonkorrigeret",
-        "checkedAt": "2026-12-09T22:56:46+01:00"
+        "checkedAt": "2026-12-17T14:55:53+01:00"
       },
       "regions": {
         "state": "ok",
@@ -47,7 +47,7 @@
         "latestPeriod": "2026M09",
         "unit": "personer og fuldtidsbeskæftigede",
         "seasonalAdjustment": "faktiske tal, ikke sæsonkorrigeret",
-        "checkedAt": "2026-12-09T22:56:46+01:00"
+        "checkedAt": "2026-12-17T14:55:53+01:00"
       },
       "retention": {
         "state": "ok",
@@ -57,16 +57,21 @@
         "selectedCohort": "2021M09",
         "unit": "andel, pct.",
         "seasonalAdjustment": "ikke relevant",
-        "checkedAt": "2026-12-09T22:56:46+01:00"
+        "checkedAt": "2026-12-17T14:55:53+01:00"
       }
     },
     "updateStatus": {
-      "state": "failed",
-      "successful": [],
-      "failed": [
-        "Jobindsats-kald fejlede: <urlopen error timed out>"
+      "state": "ok",
+      "successful": [
+        "foreignWorkers",
+        "totalEmployees",
+        "residence",
+        "residencePermits",
+        "regions",
+        "retention"
       ],
-      "checkedAt": "2026-12-16T18:47:55+01:00"
+      "failed": [],
+      "checkedAt": "2026-12-17T14:55:53+01:00"
     },
     "methodNotes": [
       "Andelen er beregnet som udenlandske fuldtidsbeskæftigede divideret med Jobindsats-målingen 'Antal lønmodtagere efter bopæl'.",

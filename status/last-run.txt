@@ -1,6 +1,4 @@
-status: fejl
-tid_utc: 2026-12-16T17:42:54Z
-dato_dk: 2026-12-16
+status: ok
+tid_utc: 2026-12-17T13:55:11Z
+dato_dk: 2026-12-17
 uge_dk: 2026-W51
-trin: opdatering
-fejl:  main() File "/home/runner/work/udenlandskeloenmodtagere/udenlandskeloenmodtagere/scripts/run_update.py", line 159, in main fetch_sources.main() File "/home/runner/work/udenlandskeloenmodtagere/udenlandskeloenmodtagere/scripts/fetch_sources.py", line 594, in main data = build() ^^^^^^^ File "/home/runner/work/udenlandskeloenmodtagere/udenlandskeloenmodtagere/scripts/fetch_sources.py", line 457, in build tables = api.get('tables', {'format': 'json'}) ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ File "/home/runner/work/udenlandskeloenmodtagere/udenlandskeloenmodtagere/scripts/jobindsats_api.py", line 46, in get raise RuntimeError(f'Jobindsats-kald fejlede: {last}') RuntimeError: Jobindsats-kald fejlede: <urlopen error timed out> 
